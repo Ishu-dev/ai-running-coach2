@@ -1,0 +1,5 @@
+{
+  "name": "AI Running Coach",
+  "description": "An AI-powered running coach and route builder that generates personalized circular routes and coaching tips based on natural language goals.",
+  "requestFramePermissions": ["geolocation"]
+}
